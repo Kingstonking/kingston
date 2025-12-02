@@ -1,0 +1,2 @@
+based on the input bu the user select the toole like calculater,translater and websearch
+and give the answer for the given input
